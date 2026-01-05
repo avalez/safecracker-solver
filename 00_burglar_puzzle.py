@@ -110,15 +110,7 @@ if __name__ == "__main__":
     from generate_puzzle import generate_burglar_data
     target = 30
     num_rings = 5
-    data = {"groups": [
-        {"top": [7, 0, 16, 8, 4, 15, 7, 10, 1, 10, 4, 5, 3, 15, 16, 4, 7],
-        "bottom": [27, 13, 11, 13, 10, 18, 10, 10, 10, 10, 15, 7, 19, 18, 2, 9]},
-        {"top": [], "bottom": None},
-        {"top": [6, 1, 3, 1, 5, 11, 6, 1, 7, 11, 11, 5, 5, 13, 8, 9], "bottom": None},
-        {"top": [6, 8, 4, 7, 8, 7, 1, 6, 14, 1, 3, 5, 9, 1, 6, 2], "bottom": None},
-        {"top": [6, 3, 5, 11, 4, 8, 7, 1, 6, 3, 9, 12, 9, 6, 2, 11], "bottom": None}
-    ]}
-    #data = generate_burglar_data(target=target, n=16, num_rings=num_rings)
+    data = generate_burglar_data(target=target, n=16, num_rings=num_rings)
     
     print(f"Generated {num_rings}-Ring Puzzle")
     print(f"Target Sum: {target}")
